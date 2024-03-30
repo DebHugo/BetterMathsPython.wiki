@@ -4,6 +4,6 @@
 
 BetterMath is a module designed in python.
 This module allow to:
-- resolve equation in string
+- resolve [equation](https://github.com/Dhaiven/BetterMath/wiki/Equation) in string
 - do probability (NOT FINISHED)
 - do geometry (NOT FINISHED)
