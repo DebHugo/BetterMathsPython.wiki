@@ -1,6 +1,4 @@
 ## Usage
-- ### Equation
-
   ``` python
   # Create an equation
   equation = Equation("2+7*8cos(3)")
