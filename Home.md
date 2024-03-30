@@ -1,6 +1,4 @@
-<h1 align="center">BetterMath</h1>
-
-<p align="center">Python mathematics made easy</p>
+![alt text](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/home-page.png "Title")
 
 BetterMath is a module designed in python.
 This module allow to:
