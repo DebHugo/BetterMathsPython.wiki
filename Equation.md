@@ -1,3 +1,5 @@
+![alt text](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/equation-page.png "Title")
+
 ## Usage
   ``` python
   # Create an equation
