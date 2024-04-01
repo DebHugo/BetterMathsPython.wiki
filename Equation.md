@@ -28,8 +28,8 @@
   hyperbolic sine | sinh | ```sinh(0) -> 0```
   hyperbolic tangent | tanh | ```tanh(0) -> 0```
   factorial | add ``!`` at the end of number | ```5! -> 120```
-  least common multiple | lcm | ```lcm(5, 5) -> 5``` <br> ```lcm(5, 5, 4) -> 20```
-  Greatest Common Divisor <br> Greatest Common Factor | gcd <br> gcf | ```gcd(10, 30, 75) -> 5``` <br> ```gcf(10, 30, 75) -> 5```
+  least common multiple | lcm | ```lcm(5, 5) -> 5``` <br> ```lcm(5, 5, 4) -> 20``` <br> (as many commas as desired)
+  Greatest Common Divisor <br> Greatest Common Factor | gcd <br> gcf | ```gcd(10, 30, 75) -> 5``` <br> ```gcf(10, 30, 75) -> 5``` <br> (as many commas as desired)
   smallest item | min | ```min(3, 1, 7, 5) -> 1``` <br> (as many commas as desired)
   biggest item | max | ```max(3, 1, 7, 5) -> 7``` <br> (as many commas as desired)
 
