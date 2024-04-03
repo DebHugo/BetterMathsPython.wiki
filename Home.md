@@ -1,4 +1,4 @@
-![alt text](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/home-page.png "Title")
+![alt text](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/1.png "Title")
 
 BetterMath is a module designed in python.
 This module allow to:
