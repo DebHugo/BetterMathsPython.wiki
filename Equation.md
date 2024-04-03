@@ -1,4 +1,4 @@
-![Wiki Equation](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/equation-page.png "Title")
+![Wiki Equation](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/2.png "Title")
 
 ## Usage
 ``` python
