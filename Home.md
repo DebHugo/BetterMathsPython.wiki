@@ -2,7 +2,7 @@
 
 BetterMaths is a python module designed to be the best at boosting your programs in efieciency.
 
-Sub-modules:
+## Sub-modules:
 
 * Equation (not a sub-module, included in base BetterMaths)
 * Sequences
