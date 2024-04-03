@@ -1,7 +1,11 @@
 ![alt text](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/1.png "Title")
 
-BetterMath is a module designed in python.
-This module allow to:
-- resolve [equation](https://github.com/Dhaiven/BetterMath/wiki/Equation) in string
-- do probability (NOT FINISHED)
-- do geometry (NOT FINISHED)
+BetterMaths is a python module designed to be the best at boosting your programs in efieciency.
+
+Sub-modules:
+
+* Equation (not a sub-module, included in base BetterMaths)
+* Sequences
+* Solid geometry
+* Probability
+And more coming soon...
