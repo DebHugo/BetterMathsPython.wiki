@@ -1,14 +1,14 @@
-![Wiki Equation](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/2.png "Title")
+![Wiki Expression](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/2.png "Title")
 
 ## Usage
 ``` python
-# Create an equation
-equation = Equation("2+7*8cos(3)")
-# Resolve this equation
-equation.result() # 57.92325394625613
+# Create an expression
+expression = Expression("2+7*8cos(3)")
+# Resolve this expression
+expression.result() # 57.92325394625613
 ```
 
-Equation accept multiple math formula
+Expression accept multiple math formula
 In Math | In Module | Exemple
 --- | --- | ---
 exponetial | exp | ```exp(0) -> 1```
@@ -33,16 +33,16 @@ Greatest Common Divisor <br> Greatest Common Factor | gcd <br> gcf | ```gcd(10, 
 smallest item | min | ```min(3, 1, 7, 5) -> 1``` <br> (as many commas as desired)
 biggest item | max | ```max(3, 1, 7, 5) -> 7``` <br> (as many commas as desired)
 
-Equation accept magic number
+Expression accept magic number
 In Math | In module
 --- | ---
 π | pi
 τ | tau
 e | e
 
-Equation accept options too
+Expression accept options too
 ``` python
-equation = Equation("2+7*8cos(3)", angles=Option.RADIAN)
+expression = Expression("2+7*8cos(3)", angles=Option.RADIAN)
 ```
 
 Name of args | Values | Description
