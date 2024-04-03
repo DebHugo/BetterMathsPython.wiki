@@ -1,3 +1,5 @@
+![Wiki Solid Geometry](https://github.com/Dhaiven/BetterMath/blob/main/images/wiki/5.png "Title")
+
 Please note that every method in this submodule is calable outside of a class.
 Example: `u.collinear(v)` --> `collinear(u,v)`
 
